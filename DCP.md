@@ -397,9 +397,9 @@ Offering a demonstration is optional. An agent that offers none conforms.
 | Level | Requires | Verified by |
 |---|---|---|
 | **Conformant** | Every MUST of the Core and of each declared module | The operator, by self-assessment |
-| **Certified** | Conformant, plus every criterion of the Core and declared modules passed, and the requirements in §6.3 | A Qualifying Platform |
+| **Certified** | Conformant, plus every MUST-level criterion of the Core and declared modules passed, and the requirements in §6.3 | A Qualifying Platform |
 
-SHOULDs are recommendations at both levels, except where a SHOULD is marked as required for certification.
+SHOULDs are recommendations at both levels. Criteria marked SHOULD-level are run and reported, but do not block certification. The exception is C6.3: §6.3 requires a hash-chained log.
 
 An agent that does not meet every principle may still publish its declaration (§6.2). It is then **assessed**, not conformant: the declaration shows which principles it meets, which it does not, and which gaps belong to the platform.
 

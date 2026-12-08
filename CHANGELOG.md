@@ -16,6 +16,7 @@ After OpenAI Dots and Meta Muse reached the EU. These agents act on their own (t
 
 **Clarified**
 - C3: the platform's permission settings are part of the mandate; where they differ from the written mandate, the stricter applies
+- §6.1: Certified requires every MUST-level criterion. SHOULD-level criteria (C3.8, C6.3, C7.8, C8.2) are run and reported but do not block certification, except C6.3, which §6.3 requires. README and conformance suite aligned
 - C4: memory covers everything the agent keeps and uses, wherever the platform stores it (a store apart from the chat history, memory shared across apps and channels, files). Conformance note added to C4.6
 
 **Added**

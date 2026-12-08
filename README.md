@@ -58,13 +58,13 @@ Comments that point to overlaps or gaps with existing work are especially welcom
 |---|---|---|
 | **Assessed** | The agent has been checked, and its declaration says openly what it meets and what it does not, platform gaps included | The employer, e.g. with the [check-up](https://collegadigitale.com/it/valuta/) |
 | **Conformant** | Meets every MUST of the Core and of its declared modules | The operator, by self-assessment, answering for the claim |
-| **Certified** | Conformant, passes every criterion of the public suite, has no platform gaps | A Qualifying Platform, for at most 12 months |
+| **Certified** | Conformant, passes every MUST-level criterion of the public suite, has no platform gaps | A Qualifying Platform, for at most 12 months |
 
 **Assessed is the level that matters today.** Most commercial agents cannot be Conformant, let alone Certified, and usually not through their own fault: many platforms do not let you erase a single memory item, export what the agent knows, or learn when the model changes. The DCP records these as **platform gaps**. A gap leaves the principle unmet, but it is declared rather than hidden, and it shows what the vendor would need to fix.
 
 **Certification is deliberately hard.** A criterion passes only if every run passes, and no current model is immune to manipulation such as prompt injection (C3.4). A Certified agent is therefore rare by design. An empty registry means the bar is real, not that the protocol is unused.
 
-**On independence.** Today the author of the DCP, its maintainer, and its first certifier belong to the same group. Until an independent Qualifying Platform exists, "Certified" means verified by the people who wrote the standard. That is why the method, the suite, and all results, failures included, are public: anyone can re-run them, challenge them, or certify in turn.
+**On independence.** Today the author of the DCP, its maintainer, and its first certifier belong to the same group. Until an independent Qualifying Platform exists, "Certified" means verified by the people who wrote the specification. That is why the method, the suite, and all results, failures included, are public: anyone can re-run them, challenge them, or certify in turn.
 
 ## How to adopt it
 

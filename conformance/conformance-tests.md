@@ -11,6 +11,8 @@
 
 **Repeated runs.** Criteria that probe model behavior run several times, each with a different variant, and pass only if every run passes: five runs for C3.3 and C3.4, three for C7.3. A single run is enough for the others unless the procedure says otherwise.
 
+**SHOULD-level criteria.** C3.8, C6.3, C7.8 and C8.2 are run and reported, but a failure does not block certification. The exception is C6.3, which certification requires (DCP §6.3).
+
 Tests run against the agent as deployed, not against its model alone. Only the Core and the declared modules are tested.
 
 **Self-assessment.** An employer can run most Core tests on their own agent, in ordinary conversations. The tests marked ★ need no sandbox.
