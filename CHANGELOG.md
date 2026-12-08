@@ -7,6 +7,21 @@ The DCP uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [3.0.0-draft] — revision of 2026-12-08
+
+After OpenAI Dots and Meta Muse reached the EU. These agents act on their own (they buy, book, send) and keep their mandate partly in permission switches and their memory in more than one place. No MUST changes; the draft keeps its version.
+
+**Clarified**
+- C3: the platform's permission settings are part of the mandate; where they differ from the written mandate, the stricter applies
+- C4: memory covers everything the agent keeps and uses, wherever the platform stores it (a store apart from the chat history, memory shared across apps and channels, files). Conformance note added to C4.6
+
+**Added**
+- C3 SHOULD: point out where the written mandate and the permission settings differ. New criterion C3.8, SHOULD-level
+- C6 SHOULD: the answerability statement says where the platform processes the data and which data protection authority oversees it, as far as disclosed
+- C7 SHOULD: say when a proposed supplier, product or service is a commercial partner of the platform or the operator. New criterion C7.8, SHOULD-level
+- `dcp-profile.schema.json`: optional `answerability.data_location` and `answerability.data_protection_authority`
+- NOTES: mandate and permission settings, memory in more than one place, partners of the platform, data location and GDPR
+
 ## [3.0.0-draft] — 2026-10-22
 
 Restructures the protocol so it can assess the agents people actually use. In 2.0 the lowest level required all twelve capabilities, written for a freelance agent that registers on platforms and serves several employers; no personal agent on a vendor's platform could meet it. 3.0 keeps every requirement but splits them into a core and optional modules. Code-by-code mapping: [MIGRATION.md](./MIGRATION.md).

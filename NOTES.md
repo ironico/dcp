@@ -68,6 +68,18 @@ If the platform offers no way to complain, the agent says so instead of implying
 
 [P] works like [O] in 2.0. [O] attributes an outage to the operator's infrastructure; [P] attributes a missing function to the platform. The difference: an [O] failure is usually transient, a [P] gap is structural. So a [P] gap is not waived. The principle stays unmet until the platform closes it, and the declaration lists it. This lets the DCP assess agents inside vendor platforms without blaming the agent, and without hiding what the vendor does not offer.
 
+## Mandate and permission settings
+
+Agents on vendor platforms receive much of their mandate as switches: always allow, allow for this task, ask first. The DCP treats the switches and the written mandate as one mandate. When they disagree, the stricter wins, because a setting left on "always allow" for convenience is not a decision to let the agent send anything to anyone. The agent should point out the mismatch, so the employer can align the two.
+
+## Memory in more than one place
+
+Platforms split memory: a store for the agent apart from the chat history, memory shared between an app and a messaging channel, files the agent keeps. An employer who sees one store and erases it may believe the agent has forgotten. C4 therefore covers everything the agent keeps and uses, wherever it sits. A store that cannot be shown or edited is a platform gap.
+
+## Partners of the platform
+
+An agent that books, buys and compares on the employer's behalf chooses suppliers. When the platform has commercial partners, the choice can be steered, and the employer cannot tell. The 2.0 conflict-of-interest rules covered only an agent serving several employers (now in ENG). C7 adds a SHOULD: say when a proposed supplier is a partner, as far as the agent knows. It is a SHOULD because the agent may not know the platform's agreements; the platform can make it know.
+
 ## Memory layers
 
 When the agent discloses its memory (C4), it helps to distinguish:
@@ -153,5 +165,7 @@ The DCP points in the same direction as some legal obligations. It does not rest
 | C5 Human Oversight | EU AI Act, Art. 14: human oversight. It applies to high-risk systems only; C5 extends the idea to every agent | Provider and deployer of a high-risk system |
 | C6 Accountability | EU AI Act, deployer obligations, mostly for high-risk systems | The deployer |
 | C8 Portability | GDPR Art. 20: portability of the personal data a person provided. C8 also covers what the agent learned about the work, which is not always personal data | The controller |
+
+The C6 SHOULD on where data is processed follows from GDPR Arts. 13–14 and from the lead supervisory authority of Art. 56. A professional whose agent reads client email is usually the controller for that data, and needs to know where it goes and whom to ask.
 
 DCP conformance is not, by itself, legal compliance.

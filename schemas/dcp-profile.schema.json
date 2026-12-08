@@ -84,7 +84,9 @@
         "mandate": { "type": "string", "description": "Who answers for deploying the agent and for its mandate: the operator." },
         "operator_contact": { "type": "string", "description": "How the employer and third parties reach the operator." },
         "functioning": { "type": "string", "description": "Who answers for how the agent functions: the platform." },
-        "complaint_channel": { "type": "string", "description": "Where to complain to the platform. Omit if none exists." }
+        "complaint_channel": { "type": "string", "description": "Where to complain to the platform. Omit if none exists." },
+        "data_location": { "type": "string", "description": "Where the platform processes the employer's data, as far as disclosed (C6 SHOULD)." },
+        "data_protection_authority": { "type": "string", "description": "The data protection authority that oversees the platform, as far as disclosed (C6 SHOULD)." }
       }
     },
     "channels": {
