@@ -1,7 +1,7 @@
 # Digital Colleague Protocol (DCP)
 
 **Version:** 3.0.0-draft
-**Status:** Third draft. An open specification in public review until **2026-11-30**, not yet an adopted standard. Comments as GitHub issues, see [CONTRIBUTING.md](./CONTRIBUTING.md).
+**Status:** Third draft. An open specification in public review until **2027-01-31**, not yet an adopted standard. Comments as GitHub issues, see [CONTRIBUTING.md](./CONTRIBUTING.md).
 **Supersedes:** 2.0.0-draft (never finalized). Every 2.0 requirement is mapped in [MIGRATION.md](./MIGRATION.md).
 **Created and maintained by:** [Gennaro Varriale](https://gennarovarriale.com)
 **First implemented by:** [CollegaDigitale.com](https://www.collegadigitale.com)

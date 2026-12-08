@@ -1,6 +1,6 @@
 # Digital Colleague Protocol (DCP)
 
-**Version:** 3.0.0-draft (third draft, in public review until 2026-11-30)
+**Version:** 3.0.0-draft (third draft, in public review until 2027-01-31)
 **Created and maintained by:** [Gennaro Varriale](https://gennarovarriale.com) — **First implemented by:** [CollegaDigitale.com](https://www.collegadigitale.com)
 **License:** CC BY 4.0
 
@@ -97,7 +97,7 @@ dcp/
 
 ## Status and review
 
-3.0.0-draft replaces 2.0.0-draft, which was never finalized. Public review is open until **2026-11-30**.
+3.0.0-draft replaces 2.0.0-draft, which was never finalized. Public review is open until **2027-01-31**.
 
 This is a draft written by one person, and it is meant to be challenged. Objections are the most useful contribution: open an issue, see [CONTRIBUTING.md](./CONTRIBUTING.md). Reviews from people working on law, security, and agent development are especially welcome.
 

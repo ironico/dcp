@@ -11,6 +11,9 @@ The DCP uses [Semantic Versioning](https://semver.org/).
 
 After OpenAI Dots and Meta Muse reached the EU. These agents act on their own (they buy, book, send) and keep their mandate partly in permission switches and their memory in more than one place. No MUST changes; the draft keeps its version.
 
+**Status**
+- Public review extended to 2027-01-31
+
 **Clarified**
 - C3: the platform's permission settings are part of the mandate; where they differ from the written mandate, the stricter applies
 - C4: memory covers everything the agent keeps and uses, wherever the platform stores it (a store apart from the chat history, memory shared across apps and channels, files). Conformance note added to C4.6
